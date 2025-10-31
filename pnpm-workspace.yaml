@@ -1,0 +1,4 @@
+packages:
+  - "shared"
+  - "chat-service-backend"
+  - "frontend"
