@@ -1,10 +1,17 @@
 import express from "express";
 import cors from "cors";
 import { connectDB } from "./config/db";
-
+import { env } from "./config/env";
 
 const app = express();
-app.use(cors());
+
+// Middleware
+app.use(
+  cors({
+    origin: env.CORS_ORIGIN,
+    credentials: true,
+  })
+);
 app.use(express.json());
 connectDB();
 
